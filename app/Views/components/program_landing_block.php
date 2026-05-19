@@ -30,7 +30,7 @@ $icons = [
 ?>
 <section id="program" class="yf-program-section <?= $sectionPad ?>">
     <div class="mx-auto w-full max-w-[90rem] px-5 sm:px-8 lg:px-10 xl:px-14">
-        <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+        <div class="yf-reveal flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div>
                 <p class="text-xs font-bold uppercase tracking-[0.25em] text-red-500 md:text-sm"><?= esc($kicker) ?></p>
                 <h2 class="mt-3 max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-4xl lg:text-[2.65rem]">
@@ -62,7 +62,7 @@ $icons = [
                     $badge = trim((string) ($program['card_badge'] ?? ''));
                     $iconIdx = $idx % count($icons);
                     ?>
-                    <article class="group relative flex flex-col overflow-hidden rounded-3xl border border-orange-100/60 bg-white shadow-lg shadow-orange-100/40 transition hover:shadow-xl">
+                    <article class="yf-reveal yf-card-lift group relative flex flex-col overflow-hidden rounded-3xl border border-orange-100/60 bg-white shadow-lg shadow-orange-100/40 transition hover:shadow-xl" style="--yf-delay:<?= min($idx, 3) * 0.1 ?>s">
                         <div class="relative">
                             <div class="yf-admin-media-wrap aspect-[16/11] overflow-hidden">
                                 <img src="<?= esc($src) ?>" alt="<?= esc($program['title']) ?>" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" width="640" height="440">

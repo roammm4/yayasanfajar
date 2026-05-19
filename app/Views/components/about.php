@@ -40,7 +40,7 @@ $statTahun = trim((string) ($s['stat_tahun'] ?? '')) !== '' ? trim((string) $s['
 <section id="tentang" class="yf-about-section scroll-mt-24 py-16 md:py-20 lg:py-28">
     <div class="mx-auto w-full max-w-[90rem] px-5 sm:px-8 lg:px-10 xl:px-14">
         <div class="grid items-start gap-12 lg:grid-cols-2 lg:gap-16 xl:gap-24">
-            <div class="relative order-2 min-w-0 lg:order-1">
+            <div class="yf-reveal relative order-2 min-w-0 lg:order-1">
                 <div class="relative mx-auto max-w-xl lg:max-w-none">
                     <div class="yf-admin-media-wrap">
                     <img
@@ -71,7 +71,7 @@ $statTahun = trim((string) ($s['stat_tahun'] ?? '')) !== '' ? trim((string) $s['
                 </div>
             </div>
 
-            <div class="order-1 flex min-w-0 w-full flex-col lg:order-2">
+            <div class="yf-reveal yf-reveal-delay-2 order-1 flex min-w-0 w-full flex-col lg:order-2">
                 <p class="text-xs font-bold uppercase tracking-[0.22em] text-orange-600 md:text-sm"><?= esc($kicker) ?></p>
                 <h2 class="mt-4 max-w-xl text-3xl font-extrabold leading-[1.12] tracking-tight text-[#1a1a1a] md:text-4xl lg:text-[2.65rem] lg:leading-[1.1]">
                     <?= $headlineHtml ?>

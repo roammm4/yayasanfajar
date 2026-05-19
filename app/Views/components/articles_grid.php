@@ -37,7 +37,7 @@ $categoryFilters = $categoryFilters ?? article_category_filters();
                     $dateLabel = article_date_label($item['published_at'] ?? null, true);
                 ?>
                     <div class="relative">
-                    <a href="<?= esc($detailUrl) ?>" class="yf-article-card group flex flex-col overflow-hidden rounded-[1.35rem] bg-white shadow-sm ring-1 ring-slate-200/60 transition hover:-translate-y-0.5 hover:shadow-lg md:rounded-[1.5rem]">
+                    <a href="<?= esc($detailUrl) ?>" class="yf-article-card yf-reveal yf-card-lift group flex flex-col overflow-hidden rounded-[1.35rem] bg-white shadow-sm ring-1 ring-slate-200/60 transition md:rounded-[1.5rem]">
                         <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
                             <div class="yf-admin-media-wrap h-full">
                             <img

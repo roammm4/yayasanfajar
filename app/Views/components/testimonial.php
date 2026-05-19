@@ -86,7 +86,7 @@ $activeAvatarClass = $avatarMap[$active['avatar']] ?? 'bg-emerald-500';
 ?>
 <section id="testimoni" class="scroll-mt-24 <?= $withTopGap ? 'pt-10 md:pt-12' : 'pt-4 md:pt-6' ?> pb-16 md:pb-20 lg:pb-24">
     <div class="mx-auto w-full max-w-[90rem] px-5 sm:px-8 lg:px-10 xl:px-14">
-        <div class="rounded-[2rem] border border-orange-100/70 bg-white/95 px-6 py-7 shadow-sm md:px-10 md:py-9">
+        <div class="yf-reveal rounded-[2rem] border border-orange-100/70 bg-white/95 px-6 py-7 shadow-sm md:px-10 md:py-9">
             <div class="yf-about-stats-row">
                 <div class="yf-about-stat-cell flex flex-col items-center text-center">
                     <p class="yf-stat-gradient text-4xl font-extrabold leading-none md:text-5xl"><?= esc($statDonatur) ?></p>
@@ -108,7 +108,7 @@ $activeAvatarClass = $avatarMap[$active['avatar']] ?? 'bg-emerald-500';
         </div>
 
         <div
-            class="js-testimonial-carousel yf-testimonial-card relative mt-10 overflow-hidden rounded-[2rem] border border-orange-100/70 bg-white p-6 shadow-sm md:p-10 lg:p-12"
+            class="js-testimonial-carousel yf-testimonial-card yf-reveal yf-reveal-delay-2 relative mt-10 overflow-hidden rounded-[2rem] border border-orange-100/70 bg-white p-6 shadow-sm md:p-10 lg:p-12"
             data-slides="<?= esc(json_encode($slides, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), 'attr') ?>"
             data-avatar-map="<?= esc(json_encode($avatarMap, JSON_UNESCAPED_UNICODE), 'attr') ?>"
         >

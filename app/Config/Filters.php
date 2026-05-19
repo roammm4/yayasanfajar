@@ -63,7 +63,7 @@ class Filters extends BaseFilters
         'before' => [],
         'after' => [
             'performance',
-            'toolbar',
+            ...(ENVIRONMENT === 'development' ? ['toolbar'] : []),
         ],
     ];
 

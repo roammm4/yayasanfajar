@@ -9,12 +9,10 @@ $headline = trim((string) ($s['articles_headline'] ?? '')) !== ''
     ? trim((string) $s['articles_headline'])
     : 'Cerita yang menyalakan inspirasi.';
 
-$logoPng = FCPATH . 'assets/img/logo-yayasan-fajar.png';
-$logoSrc = is_file($logoPng)
-    ? base_url('assets/img/logo-yayasan-fajar.png')
-    : base_url('assets/img/logo-yayasan-fajar.svg');
+helper('site');
+$logoSrc = yf_logo_src();
 ?>
-<section class="yf-articles-hero relative scroll-mt-24 overflow-hidden pt-28 pb-12 md:pb-16 lg:pb-20">
+<section class="yf-articles-hero yf-reveal relative scroll-mt-24 overflow-hidden pt-28 pb-12 md:pb-16 lg:pb-20">
     <div class="yf-articles-hero-watermark pointer-events-none absolute inset-y-0 right-0 w-[min(58vw,32rem)]" aria-hidden="true">
         <img
             src="<?= esc($logoSrc) ?>"

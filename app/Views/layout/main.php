@@ -2,16 +2,18 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#fff7ed">
     <title><?= esc($metaTitle ?? 'Yayasan Fajar') ?></title>
     <meta name="description" content="Website resmi Yayasan Fajar — jembatan kebaikan yang transparan dan berkelanjutan.">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="<?= base_url('assets/css/site.min.css') ?>">
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<?php helper('admin'); ?>
+<?php helper(['admin', 'site']); ?>
 <body class="yf-page text-slate-800 antialiased<?= is_admin() ? ' yf-admin-mode' : '' ?>">
     <?= $this->include('components/navbar') ?>
     <?php if (session('success') || session('error')): ?>

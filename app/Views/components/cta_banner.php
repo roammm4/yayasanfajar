@@ -12,14 +12,12 @@ $bgImage = $bgRaw !== '' ? $bgRaw : 'https://images.unsplash.com/photo-141687959
 $waDigits = preg_replace('/\D/', '', (string) ($s['contact_wa'] ?? '6281234567890'));
 $waLink = $waDigits !== '' ? 'https://wa.me/' . $waDigits . '?text=' . rawurlencode('Halo, saya ingin bergabung sebagai relawan Yayasan Fajar.') : site_url('/#kontak');
 
-$logoPng = FCPATH . 'assets/img/logo-yayasan-fajar.png';
-$logoSrc = is_file($logoPng)
-    ? base_url('assets/img/logo-yayasan-fajar.png')
-    : base_url('assets/img/logo-yayasan-fajar.svg');
+helper('site');
+$logoSrc = yf_logo_src();
 ?>
 <section id="cta-donasi" class="scroll-mt-24 pb-16 md:pb-20 lg:pb-24">
     <div class="mx-auto w-full max-w-[90rem] px-5 sm:px-8 lg:px-10 xl:px-14">
-        <div class="yf-cta-banner relative min-h-[380px] overflow-hidden rounded-[2rem] md:min-h-[420px] md:rounded-[2.5rem] lg:min-h-[460px] lg:rounded-[2.75rem]">
+        <div class="yf-cta-banner yf-reveal relative min-h-[380px] overflow-hidden rounded-[2rem] md:min-h-[420px] md:rounded-[2.5rem] lg:min-h-[460px] lg:rounded-[2.75rem]">
             <div class="yf-admin-media-wrap absolute inset-0">
             <img
                 src="<?= esc($bgImage) ?>"

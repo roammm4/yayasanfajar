@@ -51,7 +51,7 @@ $visionHtml = preg_match('/' . preg_quote($visionHl, '/') . '/u', $visionHead)
 
     <div class="relative z-[1] mx-auto w-full max-w-[90rem] px-5 sm:px-8 lg:px-10 xl:px-14">
         <div class="grid gap-14 lg:grid-cols-2 lg:gap-16 xl:gap-24">
-            <div>
+            <div class="yf-reveal">
                 <div class="inline-flex items-center gap-2 rounded-full border border-amber-500/30 bg-white/5 px-3 py-1.5 backdrop-blur-sm">
                     <span class="text-amber-400" aria-hidden="true">
                         <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/></svg>
@@ -66,7 +66,7 @@ $visionHtml = preg_match('/' . preg_quote($visionHl, '/') . '/u', $visionHead)
                 </p>
             </div>
 
-            <div>
+            <div class="yf-reveal yf-reveal-delay-2">
                 <div class="inline-flex items-center gap-2 rounded-full border border-amber-500/30 bg-white/5 px-3 py-1.5 backdrop-blur-sm">
                     <span class="text-amber-400" aria-hidden="true">
                         <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/></svg>

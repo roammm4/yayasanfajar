@@ -6,10 +6,8 @@ $titleRaw = $s['hero_title'] ?? 'Menyalakan Harapan, Membangun Masa Depan.';
 $waDigits = preg_replace('/\D/', '', (string) ($s['contact_wa'] ?? '6281234567890'));
 $waLink = $waDigits !== '' ? 'https://wa.me/' . $waDigits . '?text=' . rawurlencode('Halo, saya ingin informasi menjadi relawan Yayasan Fajar.') : site_url('/#kontak');
 
-$logoPng = FCPATH . 'assets/img/logo-yayasan-fajar.png';
-$logoSrc = is_file($logoPng)
-    ? base_url('assets/img/logo-yayasan-fajar.png')
-    : base_url('assets/img/logo-yayasan-fajar.svg');
+helper('site');
+$logoSrc = yf_logo_src();
 
 // Sorot kata "Harapan" seperti desain (fallback parsing)
 $highlight = 'Harapan';
@@ -29,9 +27,11 @@ if (preg_match('/' . preg_quote($highlight, '/') . '/u', $titleRaw)) {
 $heroImgRaw = trim((string) ($s['hero_image_url'] ?? ''));
 $heroImg = $heroImgRaw !== '' ? $heroImgRaw : 'https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1400&q=85';
 ?>
-<section id="hero" class="yf-hero-bg relative scroll-mt-24 overflow-hidden pt-24 pb-16 md:pt-28 md:pb-24 lg:pt-32 lg:pb-28 xl:pt-36 xl:pb-32">
+<section id="hero" class="yf-hero-bg yf-hero-section relative scroll-mt-24 overflow-hidden pt-24 pb-16 md:pt-28 md:pb-24 lg:pt-32 lg:pb-28 xl:pt-36 xl:pb-32">
+    <div class="yf-hero-orb yf-hero-orb-a" aria-hidden="true"></div>
+    <div class="yf-hero-orb yf-hero-orb-b" aria-hidden="true"></div>
     <div class="mx-auto grid w-full max-w-[90rem] gap-12 px-5 sm:px-8 md:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] md:items-center md:gap-14 lg:gap-16 xl:gap-20 lg:px-10 xl:px-14">
-        <div class="order-2 md:order-1">
+        <div class="yf-reveal order-2 md:order-1">
             <div class="inline-flex items-center gap-2 rounded-full border border-rose-100 bg-rose-50/95 px-3 py-1.5 shadow-sm">
                 <svg class="h-4 w-4 shrink-0 text-red-500" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
                 <span class="yf-badge-text text-[11px] font-bold uppercase tracking-wide md:text-xs"><?= esc($badge) ?></span>
@@ -54,7 +54,7 @@ $heroImg = $heroImgRaw !== '' ? $heroImgRaw : 'https://images.unsplash.com/photo
             </p>
 
             <div class="mt-8 flex flex-wrap items-center gap-3">
-                <a href="<?= site_url('/donasi') ?>" class="yf-btn-donate-gradient inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold transition md:px-8 md:py-4 md:text-base">
+                <a href="<?= site_url('/donasi') ?>" class="yf-btn-donate-gradient yf-btn-shine inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold transition md:px-8 md:py-4 md:text-base">
                     <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
                     Donasi Sekarang
                 </a>
@@ -75,13 +75,13 @@ $heroImg = $heroImgRaw !== '' ? $heroImgRaw : 'https://images.unsplash.com/photo
             </div>
         </div>
 
-        <div class="relative order-1 md:order-2">
+        <div class="yf-reveal yf-reveal-delay-2 relative order-1 md:order-2">
             <div class="relative mx-auto w-full max-w-lg md:max-w-none">
                 <div class="yf-admin-media-wrap">
                     <img
                         src="<?= esc($heroImg) ?>"
                         alt="Kegiatan Yayasan Fajar bersama anak-anak dan relawan"
-                        class="aspect-[4/5] min-h-[280px] w-full rounded-[2.5rem] object-cover shadow-2xl shadow-orange-200/40 ring-1 ring-white/60 sm:min-h-[360px] md:aspect-[3/4] md:min-h-[420px] md:rounded-[3rem] lg:min-h-[520px] xl:min-h-[580px]"
+                        class="yf-hero-float aspect-[4/5] min-h-[280px] w-full rounded-[2.5rem] object-cover shadow-2xl shadow-orange-200/40 ring-1 ring-white/60 sm:min-h-[360px] md:aspect-[3/4] md:min-h-[420px] md:rounded-[3rem] lg:min-h-[520px] xl:min-h-[580px]"
                         loading="lazy"
                         decoding="async"
                         width="720"

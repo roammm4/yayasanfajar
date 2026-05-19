@@ -63,6 +63,9 @@ Vagrantfile
 /writable/debugbar/*
 !/writable/debugbar/index.html
 
+# Session duplikat di public (gunakan writable/session)
+/public/writable/
+
 php_errors.log
 
 #-------------------------

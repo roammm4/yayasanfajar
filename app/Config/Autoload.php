@@ -88,5 +88,5 @@ class Autoload extends AutoloadConfig
      *
      * @var list<string>
      */
-    public $helpers = ['article', 'donation', 'admin'];
+    public $helpers = ['article', 'donation', 'admin', 'site'];
 }
