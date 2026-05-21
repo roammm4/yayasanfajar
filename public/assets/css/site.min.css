@@ -755,3 +755,246 @@ section{scroll-margin-top:96px}
 @media (min-width:768px) and (max-width:1023px){
   .yf-about-stats-row{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* —— Intro hero halaman (kontak, donasi, dll.) —— */
+.yf-page-hero-intro,.yf-contact-intro,.yf-donation-intro{text-align:center}
+.yf-page-hero-title,.yf-contact-hero-title{
+  line-height:1.2;
+  text-wrap:balance;
+}
+.yf-contact-carousel{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:0;
+  width:100%;
+}
+.yf-contact-carousel-viewport{width:100%;min-width:0}
+.yf-contact-carousel-track{
+  display:flex;
+  transition:transform .4s cubic-bezier(.22,1,.36,1);
+  will-change:transform;
+}
+.yf-contact-carousel-slide{
+  flex:0 0 100%;
+  min-width:100%;
+  padding:0 .35rem;
+  box-sizing:border-box;
+}
+.yf-contact-card{
+  position:relative;
+  margin:0 auto;
+  max-width:28rem;
+  border-radius:1.35rem;
+  background:linear-gradient(145deg,#fff 0%,#fafcff 55%,#fff8fb 100%);
+  padding:2rem 1.5rem 1.5rem;
+  text-align:center;
+  box-shadow:0 20px 50px -20px rgba(15,23,42,.12),0 0 0 1px rgba(226,232,240,.8);
+}
+.yf-contact-card-icon{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:2.75rem;
+  height:2.75rem;
+  border-radius:.65rem;
+  color:#fff;
+  margin-bottom:1.25rem;
+}
+.yf-contact-card-icon--wa,.yf-contact-card-icon--email{background:#2d9588}
+.yf-contact-card-icon--map{background:#0d9488}
+.yf-contact-card-title{
+  font-size:1.35rem;
+  font-weight:800;
+  line-height:1.35;
+  color:#0f172a;
+  letter-spacing:-.02em;
+  text-align:center;
+  text-wrap:balance;
+  max-width:22rem;
+  margin-left:auto;
+  margin-right:auto;
+}
+.yf-contact-card-accent{color:#b91c1c}
+.yf-contact-card-desc{
+  margin-top:.85rem;
+  font-size:.875rem;
+  line-height:1.65;
+  color:#64748b;
+}
+.yf-contact-card-cta{
+  display:inline-flex;
+  width:100%;
+  max-width:20rem;
+  align-items:center;
+  justify-content:center;
+  gap:.5rem;
+  margin-top:1.35rem;
+  padding:.85rem 1.25rem;
+  border-radius:.75rem;
+  font-size:.9rem;
+  font-weight:700;
+  color:#fff;
+  transition:filter .15s ease,transform .15s ease;
+}
+.yf-contact-card-cta:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.yf-contact-card-cta--wa,.yf-contact-card-cta--email{background:#2d9588}
+.yf-contact-card-cta--map{background:#0f766e}
+.yf-contact-card-meta{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1rem;
+  margin-top:1.75rem;
+  padding-top:1.25rem;
+  border-top:1px solid #f1f5f9;
+  text-align:left;
+}
+.yf-contact-card-meta-item{
+  display:flex;
+  align-items:flex-start;
+  gap:.5rem;
+  font-size:.75rem;
+  line-height:1.4;
+}
+.yf-contact-meta-icon{
+  display:inline-flex;
+  flex-shrink:0;
+  align-items:center;
+  justify-content:center;
+  width:1.75rem;
+  height:1.75rem;
+  border-radius:999px;
+}
+.yf-contact-meta-icon--teal{background:rgba(45,149,136,.12);color:#2d9588}
+.yf-contact-meta-icon--red{background:rgba(185,28,28,.1);color:#b91c1c}
+.yf-contact-map-wrap{
+  margin-top:1rem;
+  overflow:hidden;
+  border-radius:.85rem;
+  border:1px solid #e2e8f0;
+}
+.yf-contact-map-iframe{
+  display:block;
+  width:100%;
+  height:11rem;
+  border:0;
+}
+.yf-contact-map-address{
+  margin-top:.75rem;
+  font-size:.8rem;
+  font-weight:600;
+  color:#475569;
+  line-height:1.5;
+}
+.yf-contact-card--map .yf-contact-card-cta{max-width:100%}
+.yf-contact-carousel-btn{
+  flex-shrink:0;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:2.5rem;
+  height:2.5rem;
+  border:1px solid #e2e8f0;
+  border-radius:999px;
+  background:#fff;
+  color:#334155;
+  box-shadow:0 4px 12px rgba(15,23,42,.06);
+  cursor:pointer;
+  transition:background-color .15s ease,border-color .15s ease,color .15s ease;
+}
+.yf-contact-carousel-btn:hover{background:#fff7ed;border-color:#fdba74;color:#c2410c}
+.yf-contact-carousel-nav{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:1rem;
+  margin-top:1.25rem;
+  padding-top:.25rem;
+}
+.yf-contact-carousel-dots{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:.45rem;
+  min-height:2.5rem;
+}
+.yf-contact-carousel-dots button{
+  width:.5rem;
+  height:.5rem;
+  border:0;
+  border-radius:999px;
+  background:#cbd5e1;
+  padding:0;
+  cursor:pointer;
+  transition:width .2s ease,background-color .2s ease;
+}
+.yf-contact-carousel-dots button.is-active{
+  width:1.75rem;
+  background:linear-gradient(90deg,#2d9588,#14b8a6);
+}
+@media (max-width:639px){
+  .yf-contact-card-meta{grid-template-columns:1fr;gap:.75rem}
+  .yf-page-hero-title{font-size:1.5rem}
+}
+
+/* —— Donasi: kartu tengah + transparansi —— */
+.yf-donation-transparency{
+  display:grid;
+  gap:1.5rem;
+  align-items:center;
+  border-radius:1.25rem;
+  background:linear-gradient(135deg,#fff7ed 0%,#fff 45%,#ecfdf5 100%);
+  padding:1.25rem 1.35rem;
+  border:1px solid rgba(251,146,60,.2);
+}
+@media (min-width:640px){
+  .yf-donation-transparency{grid-template-columns:auto 1fr}
+}
+.yf-donation-transparency-visual{
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap:1rem;
+}
+.yf-donation-transparency-ring{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  width:7.5rem;
+  height:7.5rem;
+  border-radius:999px;
+  background:#fff;
+  box-shadow:0 0 0 4px #f97316,0 12px 28px rgba(249,115,22,.22);
+}
+.yf-donation-transparency-value{
+  font-size:1.65rem;
+  font-weight:900;
+  line-height:1;
+  background:linear-gradient(92deg,#ea580c,#16a34a);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.yf-donation-transparency-label{
+  margin-top:.15rem;
+  font-size:.65rem;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.12em;
+  color:#64748b;
+}
+.yf-donation-transparency-bars{
+  display:flex;
+  align-items:flex-end;
+  gap:.35rem;
+  height:5.5rem;
+}
+.yf-donation-transparency-bars span{
+  display:block;
+  width:.65rem;
+  height:var(--h,80%);
+  border-radius:.35rem .35rem .15rem .15rem;
+  background:linear-gradient(180deg,#fb923c,#22c55e);
+  opacity:.85;
+}

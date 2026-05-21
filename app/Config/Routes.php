@@ -15,7 +15,6 @@ $routes->get('/artikel/(:segment)', 'ArticleController::show/$1');
 $routes->get('/program', 'ProgramController::index');
 $routes->get('/program/(:segment)', 'ProgramController::show/$1');
 $routes->get('/kontak', 'ContactController::index');
-$routes->post('/kontak', 'ContactController::store', ['filter' => 'csrf']);
 
 $routes->group('admin', ['namespace' => 'App\Controllers\Admin'], static function (RouteCollection $routes): void {
     $routes->get('login', 'AuthController::login', ['filter' => 'guestOnly']);
